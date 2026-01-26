@@ -1,0 +1,28 @@
+/* Modern Scrollbar to match the theme */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #292524; /* Stone 900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #C2410C; /* Orange 700 */
+  border-radius: 6px;
+  border: 3px solid #292524;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #EA580C; /* Orange 600 */
+}
+
+/* Global Selection Color */
+::selection {
+  background-color: #fed7aa; /* Orange 200 */
+  color: #7c2d12; /* Orange 900 */
+}
+
+body {
+  background-color: #fafaf9; /* Stone 50 */
+}
